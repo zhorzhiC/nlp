@@ -1,0 +1,51 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Dependencies, downloaded models and runtime
+.venv/
+runtime/
+models/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+
+# Rebuild the corpus and indexes from the pinned public sources
+data/*
+!data/russian_dataset.lock.json
+!data/corpus_stats.json
+*.sqlite*
+*.db
+
+# Android local state and generated deliverables
+android-app/.gradle/
+android-app/.kotlin/
+android-app/.idea/
+android-app/**/build/
+android-app/local.properties
+artifacts/
+
+# Detailed inference traces and local UI checks
+reports/*
+!reports/results.json
+!reports/analysis.md
+!reports/generation.csv
+!reports/retrieval.csv
+!reports/comparison.png
+!reports/k_sensitivity.png
+!reports/experiment_verification.json
+!reports/evaluation_selection.json
+!reports/answer_format_validation.json
+!reports/answer_format_comparison.json
+!reports/history/
+reports/history/*/*
+!reports/history/*/results.json
+source_manifest.json
