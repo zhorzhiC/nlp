@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "split": "dev",
+  "policy": {
+    "version": "yes-no-v1",
+    "boolean_answers": [
+      "Yes",
+      "No"
+    ],
+    "aliases": {
+      "yes": "Yes",
+      "true": "Yes",
+      "\u0434\u0430": "Yes",
+      "no": "No",
+      "false": "No",
+      "\u043d\u0435\u0442": "No"
+    },
+    "scope": "Whole answer only; optional outer quotes and terminal .!?; no reference labels or question types used."
+  },
+  "source_sha256": "1482589a3d0e72fd4433ffe56873f114bd8556aba78477cf17793a17a19de142",
+  "question_ids": [
+    "2cd37743bcc7ea3bd405ce6d91e79e5339d7642e",
+    "348886b4762db063711ef8b7a10952375fbdcb57",
+    "42084c41343e5a6ae58a22e5bfc5ce987b5173de",
+    "50e80cfa84200717921840fddcf3b051a9216ad8",
+    "5eabfc6cc8aa8a99e6e42514ef9584569cb75dec",
+    "68cd8433a75eee7d100dbbfedebbf53873a21720",
+    "7cd22ca9e107d2b13a7cc94252aaa9007976b338",
+    "8dc707a0daf7bff61a97d9d854283e65c0c85064",
+    "92d1a6df3041667dc662376938bc65527a5a1c3c",
+    "a0543b4afda15ea47c1e623c7f00d4aaca045be0",
+    "adbf33c6144b2f5c40d0c6a328a92687a476f371",
+    "b1cf5739467ba90059add58d11b73d075a11ec86",
+    "c49ee6ac4dc812ff84d255886fd5aff794f53c39",
+    "ee417fea65f9b1029455797671da0840c8c1abbe",
+    "f03112b868b658c954db62fc64430bebbaa7d9e0"
+  ],
+  "generation": [
+    {
+      "method": "bm25",
+      "questions": 15,
+      "answered": 2,
+      "refusals": 13,
+      "format_failures": 0,
+      "format_violations": 0,
+      "normalized_answers": 0,
+      "Answer F1": 0.4,
+      "Answer F1 by type": {
+        "extractive": 0.0,
+        "abstractive": 0.0,
+        "boolean": 0.18181818181818182,
+        "none": 1.0
+      },
+      "Evidence F1": 0.5333333333333333,
+      "Missing predictions": 0
+    },
+    {
+      "method": "dense",
+      "questions": 15,
+      "answered": 2,
+      "refusals": 13,
+      "format_failures": 0,
+      "format_violations": 0,
+      "normalized_answers": 0,
+      "Answer F1": 0.4,
+      "Answer F1 by type": {
+        "extractive": 0.0,
+        "abstractive": 0.0,
+        "boolean": 0.18181818181818182,
+        "none": 1.0
+      },
+      "Evidence F1": 0.4666666666666667,
+      "Missing predictions": 0
+    },
+    {
+      "method": "hybrid",
+      "questions": 15,
+      "answered": 4,
+      "refusals": 11,
+      "format_failures": 0,
+      "format_violations": 0,
+      "normalized_answers": 0,
+      "Answer F1": 0.4,
+      "Answer F1 by type": {
+        "extractive": 0.0,
+        "abstractive": 0.0,
+        "boolean": 0.25,
+        "none": 1.0
+      },
+      "Evidence F1": 0.4,
+      "Missing predictions": 0
+    }
+  ],
+  "completed_at_utc": "2026-11-09T00:13:21.567786+00:00",
+  "selection": "All eligible text-evidence boolean dev cases; all three methods; no test labels used.",
+  "gate": "Zero final answer-format violations and generation-format failures, with at least one supported answer. F1 is descriptive, not a tuning target."
+}

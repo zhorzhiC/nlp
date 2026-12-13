@@ -1,0 +1,175 @@
+{
+  "previous_report": "reports/history/85048864cedee9a3d90c/results.json",
+  "current_fingerprint": "13f4c5734f59f5962b31a3bc9cb05cb323d573dfe1795fd787e6d5df00731d54",
+  "comparison": [
+    {
+      "method": "bm25",
+      "before": {
+        "Answer F1": 0.20926066032357543,
+        "Answer F1 by type": {
+          "extractive": 0.10373009690510761,
+          "abstractive": 0.10553111719516182,
+          "boolean": 0.0,
+          "none": 0.8181818181818182
+        },
+        "Evidence F1": 0.3055555555555555
+      },
+      "new_inference": {
+        "Answer F1": 0.266265740273579,
+        "Answer F1 by type": {
+          "extractive": 0.1052405523612954,
+          "abstractive": 0.06981500154545409,
+          "boolean": 0.14285714285714285,
+          "none": 0.9166666666666666
+        },
+        "Evidence F1": 0.2833333333333333,
+        "Missing predictions": 0
+      },
+      "old_predictions_label_normalization_only": {
+        "Answer F1": 0.24259399365690876,
+        "Answer F1 by type": {
+          "extractive": 0.10373009690510761,
+          "abstractive": 0.10553111719516182,
+          "boolean": 0.13333333333333333,
+          "none": 0.8181818181818182
+        },
+        "Evidence F1": 0.3055555555555555,
+        "Missing predictions": 0
+      },
+      "test_boolean_format_violations": 0,
+      "new_boolean_predictions": {
+        "85e417231a4bbb6691f7a89bd81710525f8fec4c": "Unanswerable",
+        "2abcff4fdedf9b17f76875cc338ba4ab8d1eccd3": "Unanswerable",
+        "59dc6b1d3da74a2e67a6fb1ce940b28d9e3d8de0": "Unanswerable",
+        "f2dba5bf75967407cce5d0a9c2618269225081f5": "Unanswerable",
+        "f40e23adc8245562c8677f0f86fa5175179b5422": "Unanswerable",
+        "acac0606aab83cae5d13047863c7af542d58e54c": "Yes",
+        "376e8ed6e039e07c892c77b7525778178d56acb7": "Unanswerable",
+        "e56c1f0e9eabda41f929d0dfd5cfa50edd69fa89": "Unanswerable",
+        "344238de7208902f7b3a46819cc6d83cc37448a0": "Unanswerable",
+        "713e1c7b0ab17759ba85d7cd2041e387831661df": "Unanswerable",
+        "3d662fb442d5fc332194770aac835f401c2148d9": "Unanswerable",
+        "b9686a168366aafbab1737df426e031ad74a6284": "Yes",
+        "ed7ce13cd95f7664a5e4fc530dcf72dc3808dced": "Unanswerable",
+        "56bbca3fe24c2e9384cc57f55f35f7f5ad5c5716": "Unanswerable",
+        "cc8bcea4052bf92f249dda276acc5fd16cac6fb4": "Unanswerable",
+        "9d04fc997689f44e5c9a551b8571a60b621d35c2": "Unanswerable",
+        "ad8411edf11d3429c9bdd08b3e07ee671464d73c": "Unanswerable"
+      },
+      "delta_answer_f1": 0.05700507995000359
+    },
+    {
+      "method": "dense",
+      "before": {
+        "Answer F1": 0.26711563159060936,
+        "Answer F1 by type": {
+          "extractive": 0.28427651217958244,
+          "abstractive": 0.1290727757872741,
+          "boolean": 0.0,
+          "none": 0.75
+        },
+        "Evidence F1": 0.3655555555555556
+      },
+      "new_inference": {
+        "Answer F1": 0.3369352834169287,
+        "Answer F1 by type": {
+          "extractive": 0.14569534352816085,
+          "abstractive": 0.10342181985576185,
+          "boolean": 0.3333333333333333,
+          "none": 0.9166666666666666
+        },
+        "Evidence F1": 0.37407407407407406,
+        "Missing predictions": 0
+      },
+      "old_predictions_label_normalization_only": {
+        "Answer F1": 0.3004489649239427,
+        "Answer F1 by type": {
+          "extractive": 0.28427651217958244,
+          "abstractive": 0.1290727757872741,
+          "boolean": 0.14285714285714285,
+          "none": 0.75
+        },
+        "Evidence F1": 0.3655555555555556,
+        "Missing predictions": 0
+      },
+      "test_boolean_format_violations": 0,
+      "new_boolean_predictions": {
+        "85e417231a4bbb6691f7a89bd81710525f8fec4c": "Yes",
+        "2abcff4fdedf9b17f76875cc338ba4ab8d1eccd3": "Unanswerable",
+        "59dc6b1d3da74a2e67a6fb1ce940b28d9e3d8de0": "Unanswerable",
+        "f2dba5bf75967407cce5d0a9c2618269225081f5": "Unanswerable",
+        "f40e23adc8245562c8677f0f86fa5175179b5422": "Unanswerable",
+        "acac0606aab83cae5d13047863c7af542d58e54c": "Yes",
+        "376e8ed6e039e07c892c77b7525778178d56acb7": "Unanswerable",
+        "e56c1f0e9eabda41f929d0dfd5cfa50edd69fa89": "Unanswerable",
+        "344238de7208902f7b3a46819cc6d83cc37448a0": "Unanswerable",
+        "713e1c7b0ab17759ba85d7cd2041e387831661df": "Yes",
+        "3d662fb442d5fc332194770aac835f401c2148d9": "No",
+        "b9686a168366aafbab1737df426e031ad74a6284": "Unanswerable",
+        "ed7ce13cd95f7664a5e4fc530dcf72dc3808dced": "Unanswerable",
+        "56bbca3fe24c2e9384cc57f55f35f7f5ad5c5716": "Unanswerable",
+        "cc8bcea4052bf92f249dda276acc5fd16cac6fb4": "Unanswerable",
+        "9d04fc997689f44e5c9a551b8571a60b621d35c2": "Unanswerable",
+        "ad8411edf11d3429c9bdd08b3e07ee671464d73c": "Unanswerable"
+      },
+      "delta_answer_f1": 0.06981965182631933
+    },
+    {
+      "method": "hybrid",
+      "before": {
+        "Answer F1": 0.2824156042762718,
+        "Answer F1 by type": {
+          "extractive": 0.20297900153832357,
+          "abstractive": 0.12941363263627037,
+          "boolean": 0.0,
+          "none": 0.9166666666666666
+        },
+        "Evidence F1": 0.3622222222222222
+      },
+      "new_inference": {
+        "Answer F1": 0.33781094426785874,
+        "Answer F1 by type": {
+          "extractive": 0.15193191311612364,
+          "abstractive": 0.09213002045767822,
+          "boolean": 0.2857142857142857,
+          "none": 1.0
+        },
+        "Evidence F1": 0.33591269841269844,
+        "Missing predictions": 0
+      },
+      "old_predictions_label_normalization_only": {
+        "Answer F1": 0.2990822709429385,
+        "Answer F1 by type": {
+          "extractive": 0.20297900153832357,
+          "abstractive": 0.12941363263627037,
+          "boolean": 0.07142857142857142,
+          "none": 0.9166666666666666
+        },
+        "Evidence F1": 0.3622222222222222,
+        "Missing predictions": 0
+      },
+      "test_boolean_format_violations": 0,
+      "new_boolean_predictions": {
+        "85e417231a4bbb6691f7a89bd81710525f8fec4c": "Yes",
+        "2abcff4fdedf9b17f76875cc338ba4ab8d1eccd3": "Unanswerable",
+        "59dc6b1d3da74a2e67a6fb1ce940b28d9e3d8de0": "Unanswerable",
+        "f2dba5bf75967407cce5d0a9c2618269225081f5": "Unanswerable",
+        "f40e23adc8245562c8677f0f86fa5175179b5422": "Unanswerable",
+        "acac0606aab83cae5d13047863c7af542d58e54c": "Yes",
+        "376e8ed6e039e07c892c77b7525778178d56acb7": "Unanswerable",
+        "e56c1f0e9eabda41f929d0dfd5cfa50edd69fa89": "Unanswerable",
+        "344238de7208902f7b3a46819cc6d83cc37448a0": "Yes",
+        "713e1c7b0ab17759ba85d7cd2041e387831661df": "Unanswerable",
+        "3d662fb442d5fc332194770aac835f401c2148d9": "Unanswerable",
+        "b9686a168366aafbab1737df426e031ad74a6284": "Yes",
+        "ed7ce13cd95f7664a5e4fc530dcf72dc3808dced": "Unanswerable",
+        "56bbca3fe24c2e9384cc57f55f35f7f5ad5c5716": "Unanswerable",
+        "cc8bcea4052bf92f249dda276acc5fd16cac6fb4": "Unanswerable",
+        "9d04fc997689f44e5c9a551b8571a60b621d35c2": "Unanswerable",
+        "ad8411edf11d3429c9bdd08b3e07ee671464d73c": "Unanswerable"
+      },
+      "delta_answer_f1": 0.05539533999158691
+    }
+  ],
+  "diagnostic_note": "Normalization-only scores reuse OLD predictions, not a new inference run. New-inference scores include the prompt change and fresh generation."
+}

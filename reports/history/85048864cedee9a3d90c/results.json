@@ -1,0 +1,380 @@
+{
+  "status": "completed",
+  "fingerprint": "85048864cedee9a3d90c1057b5245c21e25c4b67ab44689316c5770978875f1d",
+  "source_sha256": "40a138cdd93dbeba826e5d1f9c8bdc30e0aa7f34b7c33b5d7c6741f9f1ff8262",
+  "corpus_sha256": "664907e2d39fb4607fbb166289284998af17f615bd32424555cddb86bea3ecda",
+  "model": {
+    "available": true,
+    "model": "qwen2.5:3b-instruct-q4_K_M",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "python": "3.13.15",
+  "test_count": 60,
+  "test_types": {
+    "extractive": 18,
+    "free_form": 18,
+    "unanswerable": 7,
+    "yes_no": 17
+  },
+  "dev_questions": 114,
+  "non_text_test_questions_excluded_by_type": {
+    "free_form": 18,
+    "extractive": 7,
+    "yes_no": 5
+  },
+  "selected_configs": {
+    "bm25": 256,
+    "dense": 256,
+    "hybrid": 256
+  },
+  "retrieval": [
+    {
+      "method": "bm25",
+      "chunk_size": 256,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.1915204678362573,
+      "mrr": 0.12426900584795321,
+      "ndcg": 0.13689853990150672,
+      "seconds": 0.06985956227806144
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 256,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.2945906432748538,
+      "mrr": 0.15058479532163743,
+      "ndcg": 0.18171126743685165,
+      "seconds": 0.06985956227806144
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 256,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.4988304093567251,
+      "mrr": 0.1762113617376775,
+      "ndcg": 0.2503832079792058,
+      "seconds": 0.06985956227806144
+    },
+    {
+      "method": "dense",
+      "chunk_size": 256,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.34210526315789475,
+      "mrr": 0.26461988304093564,
+      "ndcg": 0.27395988463915255,
+      "seconds": 0.2008599991210136
+    },
+    {
+      "method": "dense",
+      "chunk_size": 256,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.4649122807017544,
+      "mrr": 0.29312865497076024,
+      "ndcg": 0.3246290868470618,
+      "seconds": 0.2008599991210136
+    },
+    {
+      "method": "dense",
+      "chunk_size": 256,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.6513157894736842,
+      "mrr": 0.32014411027568923,
+      "ndcg": 0.39462722349397134,
+      "seconds": 0.2008599991210136
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 256,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.2646198830409357,
+      "mrr": 0.1695906432748538,
+      "ndcg": 0.18612708890958024,
+      "seconds": 0.2610156763158126
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 256,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.40847953216374266,
+      "mrr": 0.20687134502923976,
+      "ndcg": 0.24764099033644255,
+      "seconds": 0.2610156763158126
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 256,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.6644736842105263,
+      "mrr": 0.23754177109440267,
+      "ndcg": 0.3379565973242853,
+      "seconds": 0.2610156763158126
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 512,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.1739766081871345,
+      "mrr": 0.11257309941520467,
+      "ndcg": 0.12381384672151077,
+      "seconds": 0.034181494738349055
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 512,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.2507309941520468,
+      "mrr": 0.1327485380116959,
+      "ndcg": 0.1597207585229267,
+      "seconds": 0.034181494738349055
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 512,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.4415204678362573,
+      "mrr": 0.15861876914508494,
+      "ndcg": 0.22679557244090048,
+      "seconds": 0.034181494738349055
+    },
+    {
+      "method": "dense",
+      "chunk_size": 512,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.2887426900584795,
+      "mrr": 0.20614035087719298,
+      "ndcg": 0.22078967372511102,
+      "seconds": 0.17680515350851542
+    },
+    {
+      "method": "dense",
+      "chunk_size": 512,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.41154970760233917,
+      "mrr": 0.23596491228070177,
+      "ndcg": 0.2723897526302446,
+      "seconds": 0.17680515350851542
+    },
+    {
+      "method": "dense",
+      "chunk_size": 512,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.627046783625731,
+      "mrr": 0.2684663046505152,
+      "ndcg": 0.3489273614641914,
+      "seconds": 0.17680515350851542
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 512,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.20906432748538012,
+      "mrr": 0.1476608187134503,
+      "ndcg": 0.15971926710767795,
+      "seconds": 0.20262022456256346
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 512,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.3296783625730994,
+      "mrr": 0.177046783625731,
+      "ndcg": 0.2118995273747694,
+      "seconds": 0.20262022456256346
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 512,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.5182748538011696,
+      "mrr": 0.20355054302422723,
+      "ndcg": 0.2780677814474195,
+      "seconds": 0.20262022456256346
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 1024,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.1564327485380117,
+      "mrr": 0.09210526315789473,
+      "ndcg": 0.10575248250922914,
+      "seconds": 0.023439752632392605
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 1024,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.23538011695906433,
+      "mrr": 0.11359649122807018,
+      "ndcg": 0.14069240468799324,
+      "seconds": 0.023439752632392605
+    },
+    {
+      "method": "bm25",
+      "chunk_size": 1024,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.39035087719298245,
+      "mrr": 0.1331140350877193,
+      "ndcg": 0.19388508154447973,
+      "seconds": 0.023439752632392605
+    },
+    {
+      "method": "dense",
+      "chunk_size": 1024,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.25584795321637427,
+      "mrr": 0.18567251461988304,
+      "ndcg": 0.19254763472811556,
+      "seconds": 0.1710672447373151
+    },
+    {
+      "method": "dense",
+      "chunk_size": 1024,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.3738304093567251,
+      "mrr": 0.21637426900584794,
+      "ndcg": 0.24622882283557443,
+      "seconds": 0.1710672447373151
+    },
+    {
+      "method": "dense",
+      "chunk_size": 1024,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.5197368421052632,
+      "mrr": 0.23800473405736564,
+      "ndcg": 0.30013327762783865,
+      "seconds": 0.1710672447373151
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 1024,
+      "k": 3,
+      "questions": 114,
+      "recall": 0.20760233918128654,
+      "mrr": 0.13157894736842105,
+      "ndcg": 0.14605311431725004,
+      "seconds": 0.18453060087810164
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 1024,
+      "k": 5,
+      "questions": 114,
+      "recall": 0.32748538011695905,
+      "mrr": 0.16271929824561404,
+      "ndcg": 0.19846239461102647,
+      "seconds": 0.18453060087810164
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 1024,
+      "k": 10,
+      "questions": 114,
+      "recall": 0.4788011695906433,
+      "mrr": 0.18052422723475356,
+      "ndcg": 0.2505102646829606,
+      "seconds": 0.18453060087810164
+    }
+  ],
+  "generation": [
+    {
+      "method": "bm25",
+      "chunk_size": 256,
+      "questions": 60,
+      "Answer F1": 0.20926066032357543,
+      "Answer F1 by type": {
+        "extractive": 0.10373009690510761,
+        "abstractive": 0.10553111719516182,
+        "boolean": 0.0,
+        "none": 0.8181818181818182
+      },
+      "Evidence F1": 0.3055555555555555,
+      "Missing predictions": 0,
+      "refusal_precision": 0.1388888888888889,
+      "refusal_recall": 0.7142857142857143,
+      "seconds": 2.081920246667869,
+      "prompt_tokens": 65085,
+      "format_failures": 1,
+      "normalized_citations": 4,
+      "rejected_citations": 31
+    },
+    {
+      "method": "dense",
+      "chunk_size": 256,
+      "questions": 60,
+      "Answer F1": 0.26711563159060936,
+      "Answer F1 by type": {
+        "extractive": 0.28427651217958244,
+        "abstractive": 0.1290727757872741,
+        "boolean": 0.0,
+        "none": 0.75
+      },
+      "Evidence F1": 0.3655555555555556,
+      "Missing predictions": 0,
+      "refusal_precision": 0.15625,
+      "refusal_recall": 0.7142857142857143,
+      "seconds": 2.552016130000023,
+      "prompt_tokens": 67922,
+      "format_failures": 0,
+      "normalized_citations": 3,
+      "rejected_citations": 33
+    },
+    {
+      "method": "hybrid",
+      "chunk_size": 256,
+      "questions": 60,
+      "Answer F1": 0.2824156042762718,
+      "Answer F1 by type": {
+        "extractive": 0.20297900153832357,
+        "abstractive": 0.12941363263627037,
+        "boolean": 0.0,
+        "none": 0.9166666666666666
+      },
+      "Evidence F1": 0.3622222222222222,
+      "Missing predictions": 0,
+      "refusal_precision": 0.17142857142857143,
+      "refusal_recall": 0.8571428571428571,
+      "seconds": 2.50935875166615,
+      "prompt_tokens": 65979,
+      "format_failures": 1,
+      "normalized_citations": 6,
+      "rejected_citations": 32
+    }
+  ],
+  "error_count": 142,
+  "records_path": "reports/runs/85048864cedee9a3d90c/test_predictions.json",
+  "notes": [
+    "Collection-wide retrieval with paper title prepended to original QASPER question.",
+    "Dev-only chunk-size selection by nDCG@5; identical LLM settings for all methods.",
+    "Test subset is balanced by answer type, not the original QASPER distribution.",
+    "Query-vector caching disabled during benchmarks; dense and hybrid include fresh CPU query encoding after warmup.",
+    "Local generator warmed on a dev question immediately before held-out generation timings.",
+    "Malformed JSON/Unicode model outputs receive an empty predicted answer, are retained escaped, and are counted separately as format failures.",
+    "Retrieval metrics use k unique source paragraphs, derived from ranked chunks, with standard binary nDCG.",
+    "Exact quote validation checks provenance, not semantic entailment; token F1 is not a factuality guarantee."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "data/raw/qasper-train-dev-v0.3.tgz": {
+    "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+    "sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+    "bytes": 10835856
+  },
+  "data/raw/qasper-test-and-evaluator-v0.3.tgz": {
+    "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz",
+    "sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72",
+    "bytes": 3865061
+  },
+  "runtime/ollama-windows-amd64-v0.40.15.zip": {
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-windows-amd64.zip",
+    "sha256": "9ca74a7ab66ec86870b1eecac7df160df08dc4e3a291ab5d2d59bcf9310221c6",
+    "bytes": 1614941966
+  },
+  "vendor/qasper_evaluator.py": {
+    "url": "https://raw.githubusercontent.com/allenai/qasper-led-baseline/main/scripts/evaluator.py",
+    "sha256": "781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe",
+    "bytes": 6345
+  },
+  "data/raw/russian/bertscore-ru-2025.pdf": {
+    "url": "https://m.mathnet.ru/php/getFT.phtml?jrnid=tisp&option_lang=rus&paperid=992&what=fullt",
+    "sha256": "7dd53c69c10a780f8ea2173376f75d03238dfa360350fd1a034eea8312cf5a85",
+    "bytes": 897107
+  },
+  "data/raw/russian/sentiment-relations-2021.pdf": {
+    "url": "https://m.mathnet.ru/php/getFT.phtml?jrnid=tisp&option_lang=rus&paperid=608&what=fullt",
+    "sha256": "8ff16252b81ca852fffdcee94c49dd36c3d92ba7fc8d5aa9d51fa05549239527",
+    "bytes": 826193
+  },
+  "data/raw/russian/multilevel-nlp-2023.pdf": {
+    "url": "https://m.mathnet.ru/php/getFT.phtml?jrnid=iipr&option_lang=rus&paperid=20&what=fullt",
+    "sha256": "bfe20b81149a0b8ea1e8940926ee5b024ef18135e071fc884d11a88f85881ae8",
+    "bytes": 423580
+  }
+}

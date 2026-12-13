@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "fingerprint": "13f4c5734f59f5962b31a3bc9cb05cb323d573dfe1795fd787e6d5df00731d54",
+  "corpus_sha256": "664907e2d39fb4607fbb166289284998af17f615bd32424555cddb86bea3ecda",
+  "papers": 400,
+  "dev_questions": 114,
+  "dev_boolean_questions": 15,
+  "dev_format_predictions": 45,
+  "dev_format_gate_before_test": "passed",
+  "dev_test_ids_disjoint": true,
+  "frozen_backend_source_verified": true,
+  "test_questions": 60,
+  "test_predictions": 180,
+  "evaluated_backend_source_sha256": "1482589a3d0e72fd4433ffe56873f114bd8556aba78477cf17793a17a19de142",
+  "current_backend_source_sha256": "ff92ae3d1f2bbf3572c44413148ece837e1850d12fd0afdbd8b547d8bcd4ab4f",
+  "additional_backend_files": [],
+  "auxiliary_backend_files_changed_since_snapshot": [
+    "analytics.py"
+  ],
+  "source_note": "Scores refer to the saved complete source snapshot; all measured pipeline modules still match it. Auxiliary UI analytics changes are not part of the experiment.",
+  "test_boolean_format_violations": 0,
+  "same_test_questions_as_previous_run": true,
+  "same_model_and_corpus": true,
+  "same_retrieved_test_hits_as_previous_run": true,
+  "all_retrieval_indexes_match_current_corpus": true,
+  "official_f1_recomputed": "passed",
+  "official_evaluator_unchanged_sha256": "781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe",
+  "accepted_dev_and_test_citations_verified": 65,
+  "previous_reports_unchanged": "passed",
+  "previous_report": "reports/history/85048864cedee9a3d90c/results.json",
+  "scope": "Fresh collection-wide retrieval and inference; same held-out test reused, not a new independent test set."
+}
